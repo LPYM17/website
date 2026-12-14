@@ -3,74 +3,152 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Markus Leung</title>
-<meta name="description" content="1:1 help landing private banking and sales & trading roles in Hong Kong.">
+<title>Markus Leung | Private Banking & Sales & Trading Coaching, Hong Kong</title>
+<meta name="description" content="1:1 coaching to land private banking and sales & trading offers in Hong Kong, from someone who just went through it.">
 <style>
-  :root { --ink:#111; --muted:#666; --line:#e6e6e6; --bg:#fafaf8; }
+  :root { --ink:#111; --muted:#5f5f5f; --line:#e6e6e6; --bg:#fafaf8; --accent:#0f3d2e; }
   * { box-sizing:border-box; margin:0; padding:0; }
   body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
-  .wrap { max-width:680px; margin:0 auto; padding:72px 24px 56px; }
-  h1 { font-family: Georgia, "Times New Roman", serif; font-weight:400; font-size:44px; line-height:1.1; letter-spacing:-0.5px; }
-  .lead { font-size:20px; margin-top:16px; }
-  .sub { color:var(--muted); margin-top:8px; }
-  section { margin-top:56px; padding-top:28px; border-top:1px solid var(--line); }
-  h2 { font-size:13px; text-transform:uppercase; letter-spacing:1.5px; color:var(--muted); font-weight:600; margin-bottom:16px; }
-  p + p { margin-top:12px; }
-  .card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:20px 22px; margin-top:14px; }
-  .card h3 { font-size:18px; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
-  .price { font-weight:400; color:var(--muted); font-size:15px; }
-  ul { padding-left:20px; }
-  li { margin-top:6px; }
-  .btns { display:flex; gap:10px; flex-wrap:wrap; margin-top:20px; }
-  .btn { display:inline-block; background:var(--ink); color:#fff; text-decoration:none; padding:12px 20px; border-radius:8px; font-weight:600; border:1px solid var(--ink); }
+  .wrap { max-width:760px; margin:0 auto; padding:64px 24px 56px; }
+  .eyebrow { font-size:13px; letter-spacing:1.5px; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight:400; font-size:46px; line-height:1.1; letter-spacing:-0.5px; margin-top:12px; }
+  .lead { font-size:19px; margin-top:18px; color:#333; max-width:620px; }
+  .btns { display:flex; gap:10px; flex-wrap:wrap; margin-top:24px; }
+  .btn { display:inline-block; background:var(--ink); color:#fff; text-decoration:none; padding:13px 22px; border-radius:8px; font-weight:600; border:1px solid var(--ink); }
   .btn.ghost { background:transparent; color:var(--ink); }
-  footer { margin-top:64px; color:var(--muted); font-size:13px; }
-  @media (max-width:520px){ h1{font-size:36px} }
+  .logos { margin-top:36px; display:flex; gap:28px; flex-wrap:wrap; align-items:center; color:#888; font-weight:700; font-size:15px; letter-spacing:0.3px; }
+  .logos span:first-child { font-weight:400; font-size:13px; letter-spacing:1px; text-transform:uppercase; color:#999; }
+  section { margin-top:64px; padding-top:32px; border-top:1px solid var(--line); }
+  h2 { font-family: Georgia, "Times New Roman", serif; font-weight:400; font-size:30px; line-height:1.2; margin-bottom:18px; }
+  p + p { margin-top:12px; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:16px; }
+  .box { background:#fff; border:1px solid var(--line); border-radius:10px; padding:18px; }
+  .box b { display:block; margin-bottom:6px; }
+  .box p { color:var(--muted); font-size:15px; }
+  .proof { padding-left:20px; margin-top:14px; }
+  .proof li { margin-top:10px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:24px; margin-top:16px; }
+  .card h3 { font-size:20px; }
+  .tag { display:inline-block; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; color:var(--accent); margin-bottom:6px; }
+  .price { font-size:26px; font-weight:700; margin-top:10px; }
+  .price small { font-size:14px; font-weight:400; color:var(--muted); }
+  .card ul { margin-top:12px; padding-left:20px; }
+  .card li { margin-top:6px; }
+  ol.steps { padding-left:20px; }
+  ol.steps li { margin-top:10px; }
+  .faq dt { font-weight:700; margin-top:18px; }
+  .faq dd { color:#333; margin-top:4px; }
+  .cta { background:var(--ink); color:#fff; border-radius:14px; padding:36px 28px; margin-top:64px; text-align:center; }
+  .cta h2 { color:#fff; }
+  .cta .btn { background:#fff; color:var(--ink); border-color:#fff; }
+  .cta .btn.ghost { background:transparent; color:#fff; }
+  .cta .btns { justify-content:center; }
+  footer { margin-top:40px; color:#888; font-size:13px; }
+  @media (max-width:640px){ h1{font-size:36px} .grid{grid-template-columns:1fr} }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>Markus Leung</h1>
-  <p class="lead">I help students land private banking and sales &amp; trading roles in Hong Kong. 1:1, honestly, no guarantees.</p>
-  <p class="sub">Prev: Morgan Stanley (equities S&amp;T), DBS and LGT (private banking), all internships in Hong Kong · UC Berkeley, Economics</p>
+
+  <div class="eyebrow">Private banking · Sales &amp; trading · Hong Kong</div>
+  <h1>Land your private banking or S&amp;T offer in Hong Kong.</h1>
+  <p class="lead">1:1 coaching from someone who just went through Hong Kong recruiting, and got through a Morgan Stanley superday without ever having built a valuation.</p>
   <div class="btns">
     <a class="btn" href="https://calendly.com/markus-leung/30min">Book a free 15-min call</a>
     <a class="btn ghost" href="https://instagram.com/sntmarkus">DM me on Instagram</a>
   </div>
+  <div class="logos"><span>Interned at</span><span>Morgan Stanley</span><span>DBS</span><span>LGT</span><span>· UC Berkeley</span></div>
 
   <section>
-    <h2>What I do</h2>
+    <h2>Most students don't lose the offer because they're not smart enough.</h2>
+    <p>They lose it at one of three points:</p>
+    <div class="grid">
+      <div class="box"><b>1. Never get shortlisted</b><p>Applying to too few roles, too late, with a CV that doesn't say why you fit.</p></div>
+      <div class="box"><b>2. Get cut at the screen</b><p>HireVues and first rounds full of rehearsed, generic answers.</p></div>
+      <div class="box"><b>3. Freeze in the room</b><p>No real view on the market, no story, nothing that makes them want you on the desk.</p></div>
+    </div>
+    <p style="margin-top:16px">I fix those three things with you, 1:1, every week, until you're in.</p>
+  </section>
+
+  <section>
+    <h2>Why me</h2>
+    <p>I'm Markus. I spent the last few years trying to break into finance in Hong Kong, so I know exactly how confusing and stressful it is.</p>
+    <ul class="proof">
+      <li><b>I've done it recently, in Hong Kong.</b> Equities sales &amp; trading at Morgan Stanley, plus private banking at DBS and LGT.</li>
+      <li><b>I got in by cold applying.</b> My biggest internships came from cold applications, not referrals.</li>
+      <li><b>I started with close to zero technical finance.</b> I'd never built a valuation when I walked into my Morgan Stanley superday. I picked my battlefield, built a market view and pitched it as a story, and got through. That's what I teach.</li>
+      <li><b>I'll tell you what the job is really like</b>, so you can decide if it's actually for you.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Two ways to work with me</h2>
+
     <div class="card">
-      <h3>Interview Sprint <span class="price">USD 195 · founding price</span></h3>
-      <p>For when you have interviews or a superday coming. 6 hours over about 2 weeks, three rounds of: I brief you, you prep, we run a mock.</p>
+      <div class="tag">Interview coming up?</div>
+      <h3>Interview Sprint</h3>
+      <div class="price">USD 195 <small>· founding price · 6 hours over ~2 weeks</small></div>
+      <p style="margin-top:10px">Three rounds of: I brief you, you prepare, we run a mock and I break it down.</p>
       <ul>
-        <li>Your story and "why this role"</li>
-        <li>Building a real market view and pitching it</li>
-        <li>A full mock superday, then a debrief</li>
+        <li>Your story and a sharp answer to "why this role, why us"</li>
+        <li>A real market view you can pitch under pressure</li>
+        <li>A full mock superday, including a surprise case, then a debrief</li>
       </ul>
     </div>
+
     <div class="card">
-      <h3>Mentorship <span class="price">USD 65/month · founding price</span></h3>
-      <p>A weekly 1:1 call. I build your plan for your year (which roles, when to apply, what to work on) and make sure you actually do it.</p>
+      <div class="tag">Still building towards recruiting?</div>
+      <h3>1:1 Mentorship</h3>
+      <div class="price">USD 65 <small>/ month · founding price · limited to 10 students</small></div>
+      <p style="margin-top:10px">A weekly 1:1 call. I build your plan for your year and make sure you actually follow it.</p>
+      <ul>
+        <li>Which roles to target and when to apply</li>
+        <li>CV, cover letter and HireVue reviews</li>
+        <li>A weekly market habit so you can talk like you're already on the desk</li>
+        <li>WhatsApp access between calls</li>
+      </ul>
     </div>
   </section>
 
   <section>
-    <h2>Who it's for</h2>
-    <p><strong>For:</strong> students going for private banking, sales &amp; trading and other client-facing finance roles in Hong Kong.</p>
-    <p><strong>Not for:</strong> IB/M&amp;A modelling, quant, or anyone looking for a guaranteed offer or a bought internship. I don't do those.</p>
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><b>Book a free 15-minute call.</b> Tell me where you are and what you're going for.</li>
+      <li><b>Get a straight answer.</b> I'll tell you honestly whether I can help and which option fits.</li>
+      <li><b>Start.</b> We work 1:1 over Google Meet.</li>
+    </ol>
   </section>
 
   <section>
-    <h2>Get started</h2>
-    <p>Not sure if it's a fit? Book a free 15-minute call or message me on Instagram.</p>
+    <h2>Is this for you?</h2>
+    <p><b>Yes, if</b> you're a student going for private banking, sales &amp; trading or another client-facing finance role in Hong Kong, and you want someone in your corner every week.</p>
+    <p><b>No, if</b> you're going for IB/M&amp;A modelling or quant roles. That's a different skill set, and I'd rather tell you now.</p>
+  </section>
+
+  <section>
+    <h2>Questions</h2>
+    <dl class="faq">
+      <dt>Do I need strong technicals?</dt>
+      <dd>For PB and S&amp;T, you need to understand the market and talk about it clearly. That's what we work on. You don't need to be a modelling expert.</dd>
+      <dt>I'm in first or second year. Is it too early?</dt>
+      <dd>No, it's the best time. Mentorship builds your plan for your year so you're ready before recruiting starts.</dd>
+      <dt>Can you guarantee me an offer?</dt>
+      <dd>Nobody honest can. What I can promise is a clear plan, real practice and straight feedback every week.</dd>
+      <dt>Do you sell internships or referrals?</dt>
+      <dd>No. No bought internships, no made-up titles, no leaked tests. Everything you get, you earn.</dd>
+    </dl>
+  </section>
+
+  <div class="cta">
+    <h2>Not sure yet? Let's talk for 15 minutes.</h2>
+    <p style="color:#ccc">Free, no pressure. You'll leave with at least one thing to fix.</p>
     <div class="btns">
-      <a class="btn" href="https://calendly.com/markus-leung/30min">Book a free 15-min call</a>
-      <a class="btn ghost" href="https://instagram.com/sntmarkus">@sntmarkus on Instagram</a>
+      <a class="btn" href="https://calendly.com/markus-leung/30min">Book a free call</a>
+      <a class="btn ghost" href="https://instagram.com/sntmarkus">@sntmarkus</a>
     </div>
-  </section>
+  </div>
 
-  <footer>© Markus Leung · No job offers are guaranteed. Nothing here is affiliated with or endorsed by any employer mentioned.</footer>
+  <footer>© Markus Leung. Firms are named only to describe past internships; nothing here is affiliated with or endorsed by them.</footer>
 </div>
 </body>
 </html>
